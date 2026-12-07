@@ -1,0 +1,806 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="NAV_F10" info="Bejelentés telephely nélküli fémkereskedő/ telephely nélküli koncesszori fémkereskedő fémkereskedelmi engedélyköteles anyag szállításáról" mainDocumentId="NAV_F10" major="1" minor="12" mukodesiMod="NORMAL" name="NAV_F10" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="NAV_F10 Bejelentés telephely nélküli fémkereskedő/telephely nélküli koncesszori fémkereskedő fémkereskedelmi engedélyköteles anyag szállításáról" webName="NAV_F10" webOnell="false">
+    <Form id="NAV_F10" name="NAV_F10" webDefaultLength="4" webInfo="NAV_F10 Bejelentés telephely nélküli fémkereskedő/telephely nélküli koncesszori fémkereskedő fémkereskedelmi engedélyköteles anyag szállításáról" webName="NAV_F10">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynamicStructure id="120028" maxCount="99">
+            <PartIndex fgId="120028" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120002" name="Hiánypótlás" wId="FG1">
+            <Fid>0A0001F0114ZA</Fid>
+            <Fid>0A0001F0132ZA</Fid>
+            <Fid>0A0001F0102ZA</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001F0114ZA" label="Hiánypótlás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="bHIANYPOTLAS" webLength="4" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" help="D_3750.html" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001F0132ZA" label="Javítás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="bJAVITAS" webLength="4" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" help="D_30697.html" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001F0102ZA" label="Hivatkozott beküldési azonosító" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.KAPCS_XML_ID" webLength="4" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" help="D_29.html" irids="3" mask="###########################" maxLength="27" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120003" name="Azonosítás" wId="FG2">
+            <Fid>0A0001E0101ZA</Fid>
+            <Fid>0A0001E0102ZA</Fid>
+            <Fid>0A0001E0105ZA</Fid>
+            <Fid>0A0001E0106ZA</Fid>
+            <Fid>0A0001E0107ZA</Fid>
+            <Fid>0A0001E0108ZA</Fid>
+            <Fid>0A0001E0109ZA</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001E0101ZA" label="Bejelentő adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.ADOSZAM" webLength="3" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" help="D_7.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001E0102ZA" label="Fémkereskedelmi / koncesszori fémkereskedelmi engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.ENGSZ" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" help="D_30080.html" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG2_G1_I1_IG3">
+                        <Field id="0A0001E0105ZA" label="Bejelentő neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.NEV" webLength="7" wId="FG2_G1_I1_IG3_F1" calculated="false" default="false" help="D_1.html" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP">
+                        <Field id="120013" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="4" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_G1_I1_IG5">
+                        <Field id="0A0001E0106ZA" label="Székhely cím:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.IRSZ" webLength="2" wId="FG2_G1_I1_IG5_F1" calculated="false" default="false" help="D_2010.html" irids="5" mask="#########" maxLength="9" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG2_G1_I1_IG6">
+                        <Field id="0A0001E0107ZA" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.VAROS" webLength="7" wId="FG2_G1_I1_IG6_F1" calculated="false" default="false" help="D_2011.html" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG2_G1_I1_IG7">
+                        <Field id="0A0001E0108ZA" label="Utca/út" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.CIM1" webLength="7" wId="FG2_G1_I1_IG7_F1" calculated="false" default="false" help="D_2012.html" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_G1_I1_IG8">
+                        <Field id="0A0001E0109ZA" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.CIM2" webLength="2" wId="FG2_G1_I1_IG8_F1" calculated="false" default="false" help="D_2013.html" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120004" name="Azonosítás" wId="FG3">
+            <Fid>120014</Fid>
+            <Fid>0A0001G0117ZA</Fid>
+            <Fid>0A0001G0118ZA</Fid>
+            <Fid>0A0001G0119ZA</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG3_G1_I1_IG1">
+                        <Field id="120014" label="Felelősségem tudatában kijelentem, hogy a közölt adatok a valóságnak megfelelnek." mandatory="false" readonly="false" searcher="false" type="LABEL" webLength="10" wId="FG3_G1_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="0A0001G0117ZA" label="Helység" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="KELTHELY" webLength="4" wId="FG3_G1_I1_IG2_F1" calculated="false" default="false" help="D_49.html" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_I1_IG3">
+                        <Field id="0A0001G0118ZA" label="Dátum" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="IKTATO.BKELT" webLength="2" wId="FG3_G1_I1_IG3_F1" calculated="true" default="false" help="D_50.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_G1_I1_IG4">
+                        <Field id="0A0001G0119ZA" label="Bejelentő azonosító" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="XML_ABEV.BEJAZON" webLength="3" wId="FG3_G1_I1_IG4_F1" calculated="false" default="false" help="D_27615.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120027" chainView="VERTICAL" defaultGroup="false" index="3" maxCount="99" nextId="120028" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120028" name="E) A szállítmányra vonatkozó adatok" wId="FG4">
+            <Fid>0BXXXXB001A</Fid>
+            <Fid>0BXXXXC0140ZA</Fid>
+            <Fid>0BXXXXC0103ZA</Fid>
+            <Fid>0BXXXXC0102ZA</Fid>
+            <Fid>0BXXXXC0104ZA</Fid>
+            <Fid>0BXXXXC0105ZA</Fid>
+            <Fid>0BXXXXC0106ZA</Fid>
+            <Fid>0BXXXXC0107ZA</Fid>
+            <Fid>0BXXXXC0109ZA</Fid>
+            <Fid>0BXXXXC0110ZA</Fid>
+            <Fid>0BXXXXC0111ZA</Fid>
+            <Fid>0BXXXXC001A</Fid>
+            <Fid>0BXXXXC0112ZA</Fid>
+            <Fid>0BXXXXC0113ZA</Fid>
+            <Fid>0BXXXXC0114ZA</Fid>
+            <Fid>0BXXXXC0115ZA</Fid>
+            <Fid>0BXXXXC0117ZA</Fid>
+            <Fid>0BXXXXC0118ZA</Fid>
+            <Fid>0BXXXXC0134ZA</Fid>
+            <Fid>0BXXXXC002A</Fid>
+            <Fid>0BXXXXC0135ZA</Fid>
+            <Fid>0BXXXXC0136ZA</Fid>
+            <Fid>0BXXXXC0137ZA</Fid>
+            <Fid>0BXXXXC0138ZA</Fid>
+            <Fid>0BXXXXC0126ZA</Fid>
+            <Fid>0BXXXXC0127ZA</Fid>
+            <Fid>0BXXXXC0119ZA</Fid>
+            <Fid>0BXXXXC0120ZA</Fid>
+            <Fid>0BXXXXC003A</Fid>
+            <Fid>0BXXXXC004A</Fid>
+            <Fid>0BXXXXC005A</Fid>
+            <Fid>0BXXXXC006A</Fid>
+            <Fid>0BXXXXC007A</Fid>
+            <Fid>0BXXXXC008A</Fid>
+            <Fid>0BXXXXC009A</Fid>
+            <Fid>0BXXXXC010A</Fid>
+            <Fid>0BXXXXC011A</Fid>
+            <Fid>0BXXXXC012A</Fid>
+            <Fid>0BXXXXC0121ZA</Fid>
+            <Fid>0BXXXXC0122ZA</Fid>
+            <Fid>0BXXXXC0123ZA</Fid>
+            <Fid>0BXXXXC0124ZA</Fid>
+            <Fid>0BXXXXC0125ZA</Fid>
+            <Fid>0BXXXXC013A</Fid>
+            <Fid>0BXXXXC014A</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG4_G1">
+                <Layout type="INLINE" wId="FG4_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG4_G1_I1_IG1">
+                        <Field id="0BXXXXB001A" label="Lapszám:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.LAPSZAM" webLength="1" wId="FG4_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="####" maxLength="4" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G1_I1_IG2">
+                        <Field id="0BXXXXC0140ZA" label="Hulladékszállítási engedélyszám:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.HULLENGSZ" webLength="4" wId="FG4_G1_I1_IG2_F1" calculated="false" default="false" help="D_4841.html" irids="8" maxLength="30" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G2">
+                <Layout type="INLINE" wId="FG4_G2_I1">
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G2_I1_IG1">
+                        <Field id="0BXXXXC0103ZA" label="A feladó neve:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.FNEV" webLength="7" wId="FG4_G2_I1_IG1_F1" calculated="false" default="false" help="D_4186.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G2_I1_IG2">
+                        <Field id="0BXXXXC0102ZA" label="Fémkereskedelmi / koncesszori fémkereskedelmi engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.FENGSZ" webLength="4" wId="FG4_G2_I1_IG2_F1" calculated="false" default="false" help="D_30734.html" irids="5" mask="FE###########" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                        <Field id="120035" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G2_I1_IG4">
+                        <Field id="0BXXXXC0104ZA" label="Székhelye:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.FIRSZ" webLength="2" wId="FG4_G2_I1_IG4_F1" calculated="false" default="false" help="D_4187.html" irids="5" mask="#########" maxLength="9" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G2_I1_IG5">
+                        <Field id="0BXXXXC0105ZA" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.FHELYSEG" webLength="7" wId="FG4_G2_I1_IG5_F1" calculated="false" default="false" help="D_4188.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G2_I1_IG6">
+                        <Field id="0BXXXXC0106ZA" label="Utca/Út/Pf." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.FUTCA" webLength="7" wId="FG4_G2_I1_IG6_F1" calculated="false" default="false" help="D_4189.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G2_I1_IG7">
+                        <Field id="0BXXXXC0107ZA" label="Házszám/Hrsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.FHSZ" webLength="2" wId="FG4_G2_I1_IG7_F1" calculated="false" default="false" help="D_4190.html" irids="8" maxLength="20" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP">
+                        <Field id="120036" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="2" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_G2_I1_IG9">
+                        <Field id="0BXXXXC0109ZA" label="Adószáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.FADOSZAM" webLength="3" wId="FG4_G2_I1_IG9_F1" calculated="false" default="false" help="D_133.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_G2_I1_IG10">
+                        <Field id="0BXXXXC0110ZA" label="Közösségi adószáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.FKOZADOSZAM" webLength="3" wId="FG4_G2_I1_IG10_F1" calculated="false" default="false" help="D_30687.html" irids="8" mask="##############" maxLength="14" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G3">
+                <Layout type="INLINE" wId="FG4_G3_I1">
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G3_I1_IG1">
+                        <Field id="0BXXXXC0111ZA" label="Címzett neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.CNEV" webLength="7" wId="FG4_G3_I1_IG1_F1" calculated="false" default="false" help="D_126.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G3_I1_IG2">
+                        <Field id="0BXXXXC001A" label="Fémkereskedelmi / koncesszori fémkereskedelmi engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.CENGSZ" webLength="4" wId="FG4_G3_I1_IG2_F1" calculated="false" default="false" help="D_30735.html" irids="5" mask="FE###########" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                        <Field id="120037" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G3_I1_IG4">
+                        <Field id="0BXXXXC0112ZA" label="Székhelye:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.CIRSZ" webLength="2" wId="FG4_G3_I1_IG4_F1" calculated="false" default="false" help="D_127.html" irids="5" mask="#########" maxLength="9" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G3_I1_IG5">
+                        <Field id="0BXXXXC0113ZA" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.CHELYSEG" webLength="7" wId="FG4_G3_I1_IG5_F1" calculated="false" default="false" help="D_128.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G3_I1_IG6">
+                        <Field id="0BXXXXC0114ZA" label="Utca/Út/Pf." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.CUTCA" webLength="7" wId="FG4_G3_I1_IG6_F1" calculated="false" default="false" help="D_129.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G3_I1_IG7">
+                        <Field id="0BXXXXC0115ZA" label="Házszám/Hrsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.CHSZ" webLength="2" wId="FG4_G3_I1_IG7_F1" calculated="false" default="false" help="D_130.html" irids="8" maxLength="20" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP">
+                        <Field id="120038" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="2" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_G3_I1_IG9">
+                        <Field id="0BXXXXC0117ZA" label="Adószáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.CADOSZAM" webLength="3" wId="FG4_G3_I1_IG9_F1" calculated="false" default="false" help="D_132.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_G3_I1_IG10">
+                        <Field id="0BXXXXC0118ZA" label="Közösségi adószáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.CKOZADOSZAM" webLength="3" wId="FG4_G3_I1_IG10_F1" calculated="false" default="false" help="D_30688.html" irids="8" mask="##############" maxLength="14" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G4">
+                <Layout type="INLINE" wId="FG4_G4_I1">
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G4_I1_IG1">
+                        <Field id="0BXXXXC0134ZA" label="Szállítást végző neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.VNEV" webLength="7" wId="FG4_G4_I1_IG1_F1" calculated="false" default="false" help="D_4834.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G4_I1_IG2">
+                        <Field id="0BXXXXC002A" label="Fémkereskedelm i/ koncesszori fémkereskedelmi engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.VENGSZ" webLength="4" wId="FG4_G4_I1_IG2_F1" calculated="false" default="false" help="D_30737.html" irids="5" mask="FE###########" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                        <Field id="120039" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G4_I1_IG4">
+                        <Field id="0BXXXXC0135ZA" label="Székhelye:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.VIRSZ" webLength="2" wId="FG4_G4_I1_IG4_F1" calculated="false" default="false" help="D_4835.html" irids="5" mask="#########" maxLength="9" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G4_I1_IG5">
+                        <Field id="0BXXXXC0136ZA" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.VHELYSEG" webLength="7" wId="FG4_G4_I1_IG5_F1" calculated="false" default="false" help="D_4836.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G4_I1_IG6">
+                        <Field id="0BXXXXC0137ZA" label="Utca/Út/Pf." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.VUTCA" webLength="7" wId="FG4_G4_I1_IG6_F1" calculated="false" default="false" help="D_4837.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G4_I1_IG7">
+                        <Field id="0BXXXXC0138ZA" label="Házszám/Hrsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.VHSZ" webLength="2" wId="FG4_G4_I1_IG7_F1" calculated="false" default="false" help="D_4838.html" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G4_I1_IG8">
+                        <Field id="0BXXXXC0126ZA" label="Szállítójármű / gépjármű típusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.JARMUTIPUS" webLength="4" wId="FG4_G4_I1_IG8_F1" calculated="false" default="false" help="D_4827.html" irids="8" maxLength="100" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G4_I1_IG9">
+                        <Field id="0BXXXXC0127ZA" label="Szállítójármű/gépjármű egyedi azonosítója" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.JARMUAZON" webLength="4" wId="FG4_G4_I1_IG9_F1" calculated="false" default="false" help="D_4828.html" irids="8" maxLength="20" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP">
+                        <Field id="120040" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="2" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G4_I1_IG11">
+                        <Field id="0BXXXXC0119ZA" label="Fuvarokmány megnevezése:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.OKMANYNEV" webLength="4" wId="FG4_G4_I1_IG11_F1" calculated="false" default="false" help="D_134.html" irids="8" maxLength="100" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G4_I1_IG12">
+                        <Field id="0BXXXXC0120ZA" label="Fuvarokmány száma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.OKMANYSZAM" webLength="4" wId="FG4_G4_I1_IG12_F1" calculated="false" default="false" help="D_135.html" irids="8" maxLength="30" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G5">
+                <Layout type="INLINE" wId="FG4_G5_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G5_I1_IG1">
+                        <Field id="0BXXXXC003A" label="Feladás helye:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.AIRSZ" webLength="2" wId="FG4_G5_I1_IG1_F1" calculated="false" default="false" help="D_30739.html" irids="5" mask="#########" maxLength="9" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G5_I1_IG2">
+                        <Field id="0BXXXXC004A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.AHELYSEG" webLength="7" wId="FG4_G5_I1_IG2_F1" calculated="false" default="false" help="D_30740.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G5_I1_IG3">
+                        <Field id="0BXXXXC005A" label="Utca/Út/Pf." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.AUTCA" webLength="7" wId="FG4_G5_I1_IG3_F1" calculated="false" default="false" help="D_30741.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G5_I1_IG4">
+                        <Field id="0BXXXXC006A" label="Házszám/Hrsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.AHSZ" webLength="2" wId="FG4_G5_I1_IG4_F1" calculated="false" default="false" help="D_30742.html" irids="8" maxLength="20" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G5_I1_IG5">
+                        <Field id="0BXXXXC007A" label="Feladás tervezett dátuma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="F10_S..ADAS_NAP" webLength="4" wId="FG4_G5_I1_IG5_F1" calculated="false" default="false" help="D_30743.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="9" type="INLINE_GROUP">
+                        <Field id="120043" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="9" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G6">
+                <Layout type="INLINE" wId="FG4_G6_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G6_I1_IG1">
+                        <Field id="0BXXXXC008A" label="Lerakodás helye:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.RIRSZ" webLength="2" wId="FG4_G6_I1_IG1_F1" calculated="false" default="false" help="D_30744.html" irids="5" mask="#########" maxLength="9" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G6_I1_IG2">
+                        <Field id="0BXXXXC009A" label="Város/község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.RHELYSEG" webLength="7" wId="FG4_G6_I1_IG2_F1" calculated="false" default="false" help="D_30745.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG4_G6_I1_IG3">
+                        <Field id="0BXXXXC010A" label="Utca/Út/Pf." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.RUTCA" webLength="7" wId="FG4_G6_I1_IG3_F1" calculated="false" default="false" help="D_30746.html" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G6_I1_IG4">
+                        <Field id="0BXXXXC011A" label="Házszám/Hrsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.RHSZ" webLength="2" wId="FG4_G6_I1_IG4_F1" calculated="false" default="false" help="D_30747.html" irids="8" maxLength="20" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G6_I1_IG5">
+                        <Field id="0BXXXXC012A" label="Lerakodás tervezett dátuma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="F10_S..BETAR_NAP" webLength="4" wId="FG4_G6_I1_IG5_F1" calculated="false" default="false" help="D_30748.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="9" type="INLINE_GROUP">
+                        <Field id="120042" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="9" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G7">
+                <Layout type="INLINE" wId="FG4_G7_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G7_I1_IG1">
+                        <Field id="0BXXXXC0121ZA" label="Vámtarifaszáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="F10_S.HS" webLength="4" wId="FG4_G7_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_4822.html" irids="8" maxLength="30" metaType="1" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_G7_I1_IG2">
+                        <Field id="0BXXXXC0122ZA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.HS_ANYAG" webLength="3" wId="FG4_G7_I1_IG2_F1" calculated="true" default="false" help="D_30683.html" irids="8" maxLength="250" metaType="1" round="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP">
+                        <Field id="120041" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="5" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G7_I1_IG4">
+                        <Field id="0BXXXXC0123ZA" label="FAJ" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="F10_S.FAJ" webLength="2" wId="FG4_G7_I1_IG4_F1" calculated="false" default="false" dynList="false" help="D_4727.html" irids="3" maxLength="2" metaType="2" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG4_G7_I1_IG5">
+                        <Field id="0BXXXXC0124ZA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.HS_ANYAGMEGNEV" webLength="10" wId="FG4_G7_I1_IG5_F1" calculated="true" default="false" help="D_4763.html" irids="8" maxLength="500" metaType="1" round="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G7_I1_IG6">
+                        <Field id="0BXXXXC0125ZA" label="Feladott mennyiség:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.MENNYF" webLength="4" wId="FG4_G7_I1_IG6_F1" calculated="false" default="false" help="D_4753.html" irids="2" mask="###########" maxLength="11" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G7_I1_IG7">
+                        <Field id="0BXXXXC013A" label="Köztes mennyiség:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.MENNYK" webLength="4" wId="FG4_G7_I1_IG7_F1" calculated="false" default="false" help="D_43816.html" irids="2" mask="###########" maxLength="11" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G7_I1_IG8">
+                        <Field id="0BXXXXC014A" label="Átvett mennyiség:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F10_S.MENNYA" webLength="4" wId="FG4_G7_I1_IG8_F1" calculated="false" default="false" help="D_43817.html" irids="2" mask="###########" maxLength="11" metaType="2" round="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="10" id="120014" label="Felelősségem tudatában kijelentem, hogy a közölt adatok a valóságnak megfelelnek."/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="M_120001.html" id="120001" leaf="true" name="Azonosítás" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120003</FieldGroupId>
+                    <FieldGroupId>120004</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120005.html" id="120005" leaf="true" name="E) A szállítmányra vonatkozó adatok" parentId="ROOT_MENUITEM" pos="2" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120028</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120005"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>32</CalcId>
+            <Msg>Mivel a  Hivatkozott beküldési azonosító mező  kitöltésre került, a Hiánypótlást, vagy a Javítást  jelölni kell!  (Hibakód=&lt;M020&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>33</CalcId>
+            <Msg>Hiánypótlás és Javítás egyszerre nem jelölhető!  (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>34</CalcId>
+            <Msg>Mivel a  Hiánypótlás vagy a Javítás jelölve lett, a Hivatkozott beküldési azonosító m,ezőt ki kell tölteni!  (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>46</CalcId>
+            <Msg>A Dátum mező kitöltése kötelező!  (Hibakód=&lt;M031&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>37</CalcId>
+            <Msg>[Nyomtatvány] Az E lapon a feladónál az egyik kitöltött kell hogy legyen: Adószám, Közösségi adószám! (Hibakód=&lt;37/&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>29</CalcId>
+            <Msg>[Nyomtatvány] Az E lapon a címzettnél az egyik kitöltött kell hogy legyen: Adószám, Közösségi adószám! (Hibakód=&lt;29/&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="8" msgLevel="fatalerror">
+            <CalcId>1</CalcId>
+            <Msg>Az adószám CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>2</CalcId>
+            <Msg>A  Fémkereskedelmi/koncesszori fémkereskedelmi engedélyszáma mezőben az engedélyszám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="fatalerror">
+            <CalcId>25</CalcId>
+            <Msg>Az engedélyszám hibás!  (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="fatalerror">
+            <CalcId>38</CalcId>
+            <Msg>A Fémkereskedelmi/koncesszori fémkereskedelmi engedélyszáma mezőt kötelező kitölteni!   (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="fatalerror">
+            <CalcId>39</CalcId>
+            <Msg>A Bejelentő neve mező kitöltése kötelező!   (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="fatalerror">
+            <CalcId>40</CalcId>
+            <Msg>A Székhely címnél az Irányítószám mező kitöltése kötelező!   (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="fatalerror">
+            <CalcId>41</CalcId>
+            <Msg>A Székhely címnél a Város/község mező kitöltése kötelező!   (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="fatalerror">
+            <CalcId>42</CalcId>
+            <Msg>A Székhely címnél a az Utca/ út mező kitöltése kötelező!  (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="fatalerror">
+            <CalcId>43</CalcId>
+            <Msg>A Székhely címnél címnél a Házszám mező kitöltése kötelező.  (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="fatalerror">
+            <CalcId>44</CalcId>
+            <Msg>A hivatkozott beküldési azonosító hibás  (Hibakód=&lt;M023&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>3</CalcId>
+            <Msg>A főlapon hiánypótlás esetén ki kell tölteni a hivatkozott beküldési azonosítót! (Hibakód=&lt;3/&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>4</CalcId>
+            <Msg>A főlapon a hiánypótlást és javítást nem lehet egyszerrre megadni! (Hibakód=&lt;4/&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>5</CalcId>
+            <Msg>A főlapon a hiánypótlást és javítást nem lehet egyszerrre megadni! (Hibakód=&lt;5/&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>24</CalcId>
+            <Msg>A főlapon javítás esetén ki kell tölteni a hivatkozott beküldési azonosítót! (Hibakód=&lt;24/&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="fatalerror">
+            <CalcId>45</CalcId>
+            <Msg>A Helység mező kitöltése kötelező!  (Hibakód=&lt;M030&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="fatalerror">
+            <CalcId>9</CalcId>
+            <Msg>A Bejelentő azonosító mező mezőben feltüntett azonosító hibás.  (Hibakód=&lt;M035&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="fatalerror">
+            <CalcId>47</CalcId>
+            <Msg>A bejelentő azonosító mező kitöltése kötelező!  (Hibakód=&lt;M034&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="error">
+            <CalcId>8</CalcId>
+            <Msg>A főlapon a Bejelentő azonosító 10 hosszan kell megadni! (Hibakód=&lt;8/&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="fatalerror">
+            <CalcId>17</CalcId>
+            <Msg>A Címzett Fémkereskedelmi/koncesszori fémkereskedelmi engedélyszáma kitöltésre került, a felüntetett engedélyszám  nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M073&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="fatalerror">
+            <CalcId>27</CalcId>
+            <Msg>A Címzett Fémkereskedelmi/koncesszori fémkereskedelmi engedélyszáma kitöltésre került, de a feltüntetett engedélyszám hibás!  (Hibakód=&lt;M072&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="warning">
+            <CalcId>57</CalcId>
+            <Msg>A Fémkereskedelmi/koncesszori fémkereskedelmi engedélyszáma mező nem került kitöltésre!   (Hibakód=&lt;M071&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="fatalerror">
+            <CalcId>18</CalcId>
+            <Msg>A Szállítást végző Fémkereskedelmi/koncesszori fémkereskedelmi engedélyszáma kitöltésre került, a felüntetett engedélyszám  nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M093&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="fatalerror">
+            <CalcId>28</CalcId>
+            <Msg>A Szállítást végző Fémkereskedelmi/koncesszori fémkereskedelmi engedélyszáma kitöltésre került, de a feltüntetett engedélyszám hibás!  (Hibakód=&lt;M092&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="warning">
+            <CalcId>64</CalcId>
+            <Msg>A Fémkereskedelmi/koncesszori fémkereskedelmi engedélyszáma mező nem került kitöltésre!   (Hibakód=&lt;M091&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="fatalerror">
+            <CalcId>73</CalcId>
+            <Msg>A Feladás helye címnél az Irányítószám mező kitöltése kötelező!   (Hibakód=&lt;M110&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="fatalerror">
+            <CalcId>74</CalcId>
+            <Msg>A Feladás helye címnél a Város/község mező kitöltése kötelező!   (Hibakód=&lt;M111&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="fatalerror">
+            <CalcId>75</CalcId>
+            <Msg>A Feladás helye címnél az Utca/ út mező kitöltése kötelező!  (Hibakód=&lt;M112&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="fatalerror">
+            <CalcId>76</CalcId>
+            <Msg>A Feladás helye címnél a Házszám mező kitöltése kötelező.  (Hibakód=&lt;M113&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="fatalerror">
+            <CalcId>36</CalcId>
+            <Msg>A Feladás tervezett dátuma nem lehet korábbi,  mint a nyomtatvány aktuális kitöltési dátuma, ha a Hiánypótlás vagy a Javítás egyik sem lett jelölve.  (Hibakód=&lt;M114&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="error">
+            <CalcId>30</CalcId>
+            <Msg>Feladás dátuma nem lehet nagyobb  mint a Lerakodás dátuma! (Hibakód=&lt;30/&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="fatalerror">
+            <CalcId>77</CalcId>
+            <Msg>A Lerakodás helye címnél az Irányítószám mező kitöltése kötelező!   (Hibakód=&lt;M120&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="fatalerror">
+            <CalcId>78</CalcId>
+            <Msg>A Lerakodás helye címnél a Város/község mező kitöltése kötelező!   (Hibakód=&lt;M121&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="fatalerror">
+            <CalcId>15</CalcId>
+            <Msg>A Feladó Fémkereskedelmi/ koncesszori fémkereskedelmi engedélyszáma kitöltésre került, a felüntetett engedélyszám  nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M053&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="fatalerror">
+            <CalcId>26</CalcId>
+            <Msg>A Feladó Fémkereskedelmi/ koncesszori fémkereskedelmi engedélyszáma kitöltésre került, de a feltüntetett engedélyszám hibás!  (Hibakód=&lt;M052&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="fatalerror">
+            <CalcId>50</CalcId>
+            <Msg>A Fémkereskedelmi/koncesszori fémkereskedelmi engedélyszáma mező nem került kitöltésre!   (Hibakód=&lt;M051&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="fatalerror">
+            <CalcId>49</CalcId>
+            <Msg>A feladó neve mező kitöltése kötelező!   (Hibakód=&lt;M050&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="fatalerror">
+            <CalcId>51</CalcId>
+            <Msg>A Feladó székhelye címnél az Irányítószám mező kitöltése kötelező!   (Hibakód=&lt;M054&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="fatalerror">
+            <CalcId>52</CalcId>
+            <Msg>A Feladó székhelye címnél a Város/község mező kitöltése kötelező!   (Hibakód=&lt;M055&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="fatalerror">
+            <CalcId>53</CalcId>
+            <Msg>A Feladó székhelye címnél a az Utca/ út mező kitöltése kötelező!  (Hibakód=&lt;M056&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="fatalerror">
+            <CalcId>54</CalcId>
+            <Msg>A Feladó székhelye címnél a Házszám mező kitöltése kötelező.  (Hibakód=&lt;M057&gt;)</Msg>
+        </Message>
+        <Message id="48" msgLevel="fatalerror">
+            <CalcId>12</CalcId>
+            <Msg>A Feladó adószáma  CDV hibás!  (Hibakód=&lt;M058&gt;)</Msg>
+        </Message>
+        <Message id="49" msgLevel="fatalerror">
+            <CalcId>79</CalcId>
+            <Msg>A Lerakodás helye címnél az Utca/ út mező kitöltése kötelező!  (Hibakód=&lt;M122&gt;)</Msg>
+        </Message>
+        <Message id="50" msgLevel="warning">
+            <CalcId>55</CalcId>
+            <Msg>A feladó Közösségi adószáma mező nem került kitöltésre.   (Hibakód=&lt;M060&gt;)</Msg>
+        </Message>
+        <Message id="51" msgLevel="fatalerror">
+            <CalcId>56</CalcId>
+            <Msg>A Címzett neve mező kitöltése kötelező!   (Hibakód=&lt;M070&gt;)</Msg>
+        </Message>
+        <Message id="52" msgLevel="fatalerror">
+            <CalcId>58</CalcId>
+            <Msg>A Címzett székhelye címnél az Irányítószám mező kitöltése kötelező!   (Hibakód=&lt;M074&gt;)</Msg>
+        </Message>
+        <Message id="53" msgLevel="fatalerror">
+            <CalcId>59</CalcId>
+            <Msg>A Címzett székhelye címnél a Város/község mező kitöltése kötelező!   (Hibakód=&lt;M075&gt;)</Msg>
+        </Message>
+        <Message id="54" msgLevel="fatalerror">
+            <CalcId>60</CalcId>
+            <Msg>A Címzett székhelye címnél a az Utca/ út mező kitöltése kötelező!  (Hibakód=&lt;M076&gt;)</Msg>
+        </Message>
+        <Message id="55" msgLevel="fatalerror">
+            <CalcId>61</CalcId>
+            <Msg>A Címzett székhelye címnél a Házszám mező kitöltése kötelező.  (Hibakód=&lt;M077&gt;)</Msg>
+        </Message>
+        <Message id="56" msgLevel="fatalerror">
+            <CalcId>16</CalcId>
+            <Msg>A Címzett adószáma  CDV hibás!  (Hibakód=&lt;M078&gt;)</Msg>
+        </Message>
+        <Message id="57" msgLevel="warning">
+            <CalcId>62</CalcId>
+            <Msg>A Címzett Közösségi adószáma mező nem került kitöltésre.   (Hibakód=&lt;M080&gt;)</Msg>
+        </Message>
+        <Message id="58" msgLevel="fatalerror">
+            <CalcId>71</CalcId>
+            <Msg>A Fuvarokmány megnevezése mező kitöltése kötelező.  (Hibakód=&lt;M102&gt;)</Msg>
+        </Message>
+        <Message id="59" msgLevel="fatalerror">
+            <CalcId>80</CalcId>
+            <Msg>A Lerakodás helye címnél a Házszám mező kitöltése kötelező.  (Hibakód=&lt;M123&gt;)</Msg>
+        </Message>
+        <Message id="60" msgLevel="fatalerror">
+            <CalcId>72</CalcId>
+            <Msg>A Fuvarokmány száma mező kitöltése kötelező.  (Hibakód=&lt;M103&gt;)</Msg>
+        </Message>
+        <Message id="61" msgLevel="fatalerror">
+            <CalcId>81</CalcId>
+            <Msg>A vámtarifaszáma mező kitöltése (kiválasztása) kötelező!   (Hibakód=&lt;M130&gt;)</Msg>
+        </Message>
+        <Message id="62" msgLevel="fatalerror">
+            <CalcId>82</CalcId>
+            <Msg>A FAJ mező kitöltése (kiválasztása) kötelező!   (Hibakód=&lt;M131&gt;)</Msg>
+        </Message>
+        <Message id="63" msgLevel="fatalerror">
+            <CalcId>83</CalcId>
+            <Msg>A Feladott mennyiség mező kitöltése (kiválasztása) kötelező!   (Hibakód=&lt;M132&gt;)</Msg>
+        </Message>
+        <Message id="64" msgLevel="fatalerror">
+            <CalcId>69</CalcId>
+            <Msg>A szállítójármű/ gépjármű típusa  mező kitöltése kötelező.  (Hibakód=&lt;M100&gt;)</Msg>
+        </Message>
+        <Message id="65" msgLevel="fatalerror">
+            <CalcId>70</CalcId>
+            <Msg>Az Egyedi azonosítója mező kitöltése kötelező.  (Hibakód=&lt;M101&gt;)</Msg>
+        </Message>
+        <Message id="66" msgLevel="fatalerror">
+            <CalcId>31</CalcId>
+            <Msg>A Lerakodás tervezett dátuma nem lehet korábbi, mint a Feladás tervezett dátuma!  (Hibakód=&lt;M124&gt;)</Msg>
+        </Message>
+        <Message id="67" msgLevel="fatalerror">
+            <CalcId>63</CalcId>
+            <Msg>A Szállítást végző neve mező kitöltése kötelező!   (Hibakód=&lt;M090&gt;)</Msg>
+        </Message>
+        <Message id="68" msgLevel="fatalerror">
+            <CalcId>65</CalcId>
+            <Msg>A Szállítást végző székhelye címnél az Irányítószám mező kitöltése kötelező!   (Hibakód=&lt;M094&gt;)</Msg>
+        </Message>
+        <Message id="69" msgLevel="fatalerror">
+            <CalcId>66</CalcId>
+            <Msg>A Szállítást végző székhelye címnél a Város/község mező kitöltése kötelező!   (Hibakód=&lt;M095&gt;)</Msg>
+        </Message>
+        <Message id="70" msgLevel="error">
+            <CalcId>67</CalcId>
+            <Msg>kitöltött ( mezőself ) (Hibakód=&lt;67/&gt;)</Msg>
+        </Message>
+        <Message id="71" msgLevel="fatalerror">
+            <CalcId>68</CalcId>
+            <Msg>A Szállítást végző székhelye címnél a Házszám mező kitöltése kötelező.  (Hibakód=&lt;M096&gt;)</Msg>
+        </Message>
+        <Message id="72" msgLevel="fatalerror">
+            <CalcId>48</CalcId>
+            <Msg>A Hulladékszállítási engedélyszám mező  kitöltése kötelező!   (Hibakód=&lt;M040&gt;)</Msg>
+        </Message>
+        <Message id="73" msgLevel="fatalerror">
+            <CalcId>35</CalcId>
+            <Msg>A  Dátum mezőben megadott dátum nem lehet korábbi, mint a kitöltés aktuális dátuma!  (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="74" msgLevel="error">
+            <CalcId>100010</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100045</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120004</SearchFieldGroupId>
+        <SearchFieldGroupId>120028</SearchFieldGroupId>
+        <ValuesList id="-2012233420" index="1">
+            <List>1=akkumulátor</List>
+            <List>2=csatornafedél, csatornarács, vízelvezető csatorna elemek fémhulladéka</List>
+            <List>3=csőszerelvény fémhulladék</List>
+            <List>4=csövek, rudak fémhulladék</List>
+            <List>5=egyéb ipari fémhulladék</List>
+            <List>6=egyéb*</List>
+            <List>7=ipari elektronikai berendezés, villanyoszlop fémhulladék, trafóházak, elektromos betápláló transzformátor, elosztó szekrények</List>
+            <List>8=emléktábla fémhulladék</List>
+            <List>9=építőipar fémhulladéka</List>
+            <List>10=építőipar segédeszközeinek fémhulladéka (állványrendszer, zsalurendszer)</List>
+            <List>11=forgács fémhulladék</List>
+            <List>12=a 31. pont szerinti jellemzőkkel rendelkező fémhulladék kivételével a gépjármű/haszongépjármű, egyéb közlekedési eszköz (pl. kerékpár) bontási fémhulladéka (gépjármű alkatrész, gépalkatrész, mezőgazdasági berendezések alkatrésze)</List>
+            <List>13=háztartási fémhulladékok</List>
+            <List>14=ipari és mezőgazdasági vízépítési berendezések és alkatrészek, zsilipek, árvízvédelmi berendezések és alkatrészei, földgáz építési vezeték, berendezés és alkatrész fémhulladéka</List>
+            <List>15=huzal fémhulladék</List>
+            <List>16=irodai fémhulladék</List>
+            <List>17=ipari eredetű kábel fémhulladék, ólomkábelről lebontott ólomköpeny fémhulladék, légkábeltartó acélsodrony fémhulladék, nagyfeszültségű kábel fémhulladék (háztartási és irodai gépekből származó kábelhulladékok kivételével)</List>
+            <List>18=közlekedési műtárgy fémhulladéka (híd, hídkorlát, felüljáró)</List>
+            <List>19=elektromos és elektronikai eszközök fémhulladéka</List>
+            <List>20=vasúti alkatrészek (sín, síncsavar, kapcsolószerek, váltó), vasúti berendezések fémhulladéka, azok alkatrészeinek fémhulladéka</List>
+            <List>21=szobor/műtárgy (öntvény/szerelt) fémhulladék, kegyeleti dísztárgy fémhulladéka</List>
+            <List>22=tűzcsapok, tűzcsapszerelvények</List>
+            <List>23=telekommunikációs szolgáltatók eszközeinek, berendezéseinek fémhulladéka (pl. antennák, távközlési berendezések, távközlési aknafedél)</List>
+            <List>24=bálázott, préselt fémhulladék</List>
+            <List>25=aprított fémhulladék</List>
+            <List>26=kerítéselem, kerítés drótháló</List>
+            <List>27=konténerek</List>
+            <List>28=közlekedési tábla</List>
+            <List>29=csomagolási fémhulladék</List>
+            <List>30=csomagolási alumínium hulladék</List>
+            <List>31=a gépjárművezető ülésén kívül legfeljebb nyolc ülőhellyel rendelkező személygépkocsi (M1 kategória), a legfeljebb 3,5 t műszakilag megengedett legnagyobb össztömeggel bíró tehergépkocsi (N1 kategória), valamint a háromkerekű gépjármű, kivéve a motoros tricikli –ideértve ezek alkatrészeit és anyagait –  bontási fémhulladéka</List>
+            <List>32=katalizátor</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+            <Value>4</Value>
+            <Value>5</Value>
+            <Value>6</Value>
+            <Value>7</Value>
+            <Value>8</Value>
+            <Value>9</Value>
+            <Value>10</Value>
+            <Value>11</Value>
+            <Value>12</Value>
+            <Value>13</Value>
+            <Value>14</Value>
+            <Value>15</Value>
+            <Value>16</Value>
+            <Value>17</Value>
+            <Value>18</Value>
+            <Value>19</Value>
+            <Value>20</Value>
+            <Value>21</Value>
+            <Value>22</Value>
+            <Value>23</Value>
+            <Value>24</Value>
+            <Value>25</Value>
+            <Value>26</Value>
+            <Value>27</Value>
+            <Value>28</Value>
+            <Value>29</Value>
+            <Value>30</Value>
+            <Value>31</Value>
+            <Value>32</Value>
+        </ValuesList>
+        <ValuesList id="1826005472" index="2">
+            <List>7204=Vas</List>
+            <List>7404=Réz</List>
+            <List>7503=Nikkel</List>
+            <List>7602=Alumínium</List>
+            <List>7802=Ólom</List>
+            <List>7902=Cink</List>
+            <List>8002=Ón</List>
+            <List>8101=Wolfram</List>
+            <List>8102=Molibdén</List>
+            <List>8103=Tantál</List>
+            <List>8104=Magnézium</List>
+            <List>8105=Kobalt</List>
+            <List>8106=Bizmut</List>
+            <List>8107=Kadmium</List>
+            <List>8108=Titán</List>
+            <List>8109=Cirkónium</List>
+            <List>8110=Antimon</List>
+            <List>8111=Mangán</List>
+            <List>8112=Króm és Vanádium</List>
+            <Value>7204</Value>
+            <Value>7404</Value>
+            <Value>7503</Value>
+            <Value>7602</Value>
+            <Value>7802</Value>
+            <Value>7902</Value>
+            <Value>8002</Value>
+            <Value>8101</Value>
+            <Value>8102</Value>
+            <Value>8103</Value>
+            <Value>8104</Value>
+            <Value>8105</Value>
+            <Value>8106</Value>
+            <Value>8107</Value>
+            <Value>8108</Value>
+            <Value>8109</Value>
+            <Value>8110</Value>
+            <Value>8111</Value>
+            <Value>8112</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
